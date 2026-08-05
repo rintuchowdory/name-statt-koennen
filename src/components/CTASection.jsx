@@ -16,7 +16,7 @@ export default function CTASection() {
               Anonym, sicher, ohne Beweisnot. Jede Geschichte macht
               das Bild vollstaendiger. Kein Klarname, keine Pflichtfelder.
             </p>
-            <a href="#"
+            <a href="mailto:rintuchowdory@yahoo.com?subject=Erfahrungsbericht%20%E2%80%93%20Name%20statt%20K%C3%B6nnen"
               className="inline-flex items-center gap-2 bg-ink text-paper px-5 py-2.5 rounded-full text-sm font-medium hover:bg-ink/90 transition-colors">
               Erfahrung einreichen
             </a>

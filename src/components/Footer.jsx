@@ -16,6 +16,14 @@ export default function Footer() {
             GitHub Repository →
           </a>
         </div>
+        <div className="flex flex-col gap-2 text-sm text-muted">
+          <a href="./impressum.html" className="hover:text-ink transition-colors">
+            Impressum
+          </a>
+          <a href="./datenschutz.html" className="hover:text-ink transition-colors">
+            Datenschutz
+          </a>
+        </div>
         <p className="text-xs text-muted">MIT Lizenz · 2025</p>
       </div>
     </footer>
